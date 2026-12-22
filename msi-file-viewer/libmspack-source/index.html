@@ -1,0 +1,52 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>MSI File Viewer - libmspack source and relink materials - Coobbi</title>
+  <link rel="icon" type="image/png" href="../../assets/icons/coobbi.png">
+  <meta name="description" content="Corresponding source and relink materials for libmspack used by MSI File Viewer.">
+  <link rel="canonical" href="https://coobbi.com/msi-file-viewer/libmspack-source/">
+  <link rel="stylesheet" href="../../assets/style.css">
+</head>
+<body>
+  <header class="site-header"><div class="nav"><a class="brand" href="../../index.html"><img class="site-logo" src="../../assets/icons/coobbi.png" alt="Coobbi logo"><span>Coobbi</span></a><div class="nav-links"><a href="../../index.html">Home</a><a href="../../apps.html">Apps</a><a href="../../contact.html">Contact</a></div></div></header>
+  <section class="page-hero"><div class="container"><h1>MSI File Viewer - libmspack source and relink materials</h1><p>Corresponding source for libmspack used by MSI File Viewer (LGPL-2.1)</p></div></section>
+  <main class="container app-detail">
+    <section class="card">
+      <h2>Source archive (unmodified upstream)</h2>
+      <p><a href="libmspack-4df0e3d2ba6557ff54574a7182888f8546815315.tar.gz">Download libmspack-4df0e3d2ba6557ff54574a7182888f8546815315.tar.gz</a></p>
+      <p>Version: libmspack 0.12alpha (master snapshot)<br>
+      Upstream commit: <code>4df0e3d2ba6557ff54574a7182888f8546815315</code><br>
+      SHA-256: <code>f942686d4db52184933169820456770edf73c12fbf6df92f178a6737dd12f8ec</code><br>
+      Modifications to libmspack: <strong>None</strong></p>
+      <p>Upstream project: <a href="https://github.com/kyz/libmspack">https://github.com/kyz/libmspack</a></p>
+    </section>
+    <section class="card">
+      <h2>Relink and build materials</h2>
+      <p>MSI File Viewer uses an independent <code>libmspack.so</code> and a separate JNI bridge <code>libmsiaudit.so</code> dynamically linked against it. The current project-specific relink materials are:</p>
+      <ul>
+        <li><a href="native/msiaudit_jni.c">native/msiaudit_jni.c</a> - JNI bridge for <code>com.coobbi.msifileviewer.core.NativeCab</code></li>
+        <li><a href="native/CMakeLists.txt">native/CMakeLists.txt</a> - builds both shared libraries</li>
+        <li><a href="native/libmspack.map">native/libmspack.map</a> - version script for exported libmspack symbols</li>
+        <li><a href="README-BUILD.md">README-BUILD.md</a> - build instructions and SHA-256 details</li>
+      </ul>
+    </section>
+    <section class="card">
+      <h2>License and notices</h2>
+      <ul>
+        <li><a href="COPYING.LIB">COPYING.LIB</a> - GNU Lesser General Public License v2.1</li>
+        <li><a href="AUTHORS">AUTHORS</a></li>
+        <li><a href="README">README</a></li>
+        <li><a href="NOTICE.txt">NOTICE.txt</a></li>
+      </ul>
+      <p>libmspack is provided "AS IS", without warranty of any kind; see COPYING.LIB.</p>
+    </section>
+    <section class="card">
+      <h2>Contact</h2>
+      <p>Developer: Coobbi<br>Email: <a href="mailto:imzine.com@gmail.com">imzine.com@gmail.com</a></p>
+    </section>
+  </main>
+  <footer class="footer"><div class="footer-inner"><div>© Coobbi. Independent mobile apps and utilities.</div><div><a href="../../index.html">Home</a><a href="../../apps.html">Apps</a><a href="../../contact.html">Contact</a><a href="../../privacy.html">Website Privacy</a></div></div></footer>
+</body>
+</html>

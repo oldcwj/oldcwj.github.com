@@ -1,0 +1,29 @@
+Third-Party Notices - libmspack
+================================
+
+This application uses libmspack, dynamically linked as libmspack.so.
+
+Name:        libmspack
+Version:     0.12alpha (master snapshot)
+Commit:      4df0e3d2ba6557ff54574a7182888f8546815315
+Upstream:    https://github.com/kyz/libmspack
+Project:     https://www.cabextract.org.uk/libmspack/
+Copyright:   Copyright (C) 2003-2023 Stuart Caie and contributors (see AUTHORS)
+License:     GNU Lesser General Public License, version 2.1 (LGPL-2.1)
+             Full license text: COPYING.LIB
+
+Modifications to libmspack: None.
+
+Corresponding source code, build scripts, and the JNI bridge source used to
+relink libmspack into MSI File Viewer are available from:
+  https://coobbi.com/msi-file-viewer/libmspack-source/
+
+Additional notices retained from libmspack sources:
+- mspack/crc32.c: COPYRIGHT (C) 1986 Gary S. Brown. You may use this program,
+  or code or tables extracted from it, as desired without restriction.
+- mspack/qtmd.c: Quantum decompressor based on an implementation by
+  Matthew Russotto, used with permission; tidied by Stuart Caie.
+- Other contributors are listed in AUTHORS.
+
+libmspack is provided "AS IS", without warranty of any kind, express or
+implied; see COPYING.LIB for the full warranty disclaimer.

@@ -1,0 +1,6 @@
+{
+  global:
+    mspack_create_cab_decompressor;
+    mspack_destroy_cab_decompressor;
+  local: *;
+};
