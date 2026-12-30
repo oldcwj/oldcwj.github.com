@@ -1,0 +1,28 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>MIDI File Editor &amp; Player - LGPL source downloads - Coobbi</title>
+<meta name="description" content="Corresponding source downloads for FluidSynth and libsndfile used by MIDI File Editor &amp; Player.">
+<link rel="canonical" href="https://coobbi.com/midi-file-editor/source/">
+<style>
+body{font-family:system-ui,-apple-system,Segoe UI,Roboto,sans-serif;max-width:820px;margin:40px auto;padding:0 18px;line-height:1.6;color:#1b2430}
+a{color:#0969da}
+code{background:#f2f4f7;padding:2px 5px;border-radius:4px;word-break:break-all}
+</style>
+</head>
+<body>
+<h1>MIDI File Editor &amp; Player — LGPL corresponding source</h1>
+<p>This page provides the unmodified corresponding source archives for LGPL-2.1-or-later libraries dynamically linked by MIDI File Editor &amp; Player (Android app ID <code>com.coobbi.midifileeditor</code>).</p>
+<ul>
+<li><a href="fluidsynth-2.6.4.tar.gz">fluidsynth-2.6.4.tar.gz</a> — FluidSynth 2.6.4 (LGPL-2.1-or-later)<br>
+SHA-256: <code>ee31ce876b17ab2d0e65f8f53269e99994e9b0621bf870dfdd1d2da750a10f9f</code></li>
+<li><a href="libsndfile-1.2.2.tar.gz">libsndfile-1.2.2.tar.gz</a> — libsndfile 1.2.2 (LGPL-2.1-or-later)<br>
+SHA-256: <code>ffe12ef8add3eaca876f04087734e6e8e029350082f3251f565fa9da55b52121</code></li>
+</ul>
+<h2>Replacement / relinking</h2>
+<p>No modifications have been made to the upstream sources. The libraries are packaged as independent shared libraries (<code>libfluidsynth.so</code>, <code>libfluidsynth-assetloader.so</code>, <code>libsndfile.so</code>, etc.) and are not statically merged into the app's own code. You can build modified libraries from these archives with a compatible Android NDK and replace the matching <code>.so</code> files in an APK, then re-sign that APK for personal installation. The app contains no technical measures intended to prevent replacing LGPL shared libraries.</p>
+<p>License texts and notices are also bundled in the app under <strong>Settings → About &amp; open-source licenses</strong> and <strong>Settings → Privacy policy</strong>.</p>
+</body>
+</html>
